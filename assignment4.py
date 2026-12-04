@@ -322,10 +322,19 @@ username="student"
 password="python123"
 enter_username=input("Enter Username : ")
 enter_password=input("Enter Password : ")
-if username == enter_username :
+if username==enter_username:
+    if password==enter_password:
+        print("Access Granted")
+    else:
+        print("Access Denied")
+else:
+    print("Access Denied")  
+    #or 
+if (username==enter_username and  password==enter_password):
     print("Access Granted")
 else:
-    print("Access Denied")
+    print("Access Denied")    
+
 
 # Q33. Delivery Availability
 
@@ -540,7 +549,7 @@ else:
 product_stock = int(input("Enter product stock : "))
 payment_status = (input("Enter payment status : "))
 if product_stock>0:
-    if payment_status ==  "paid":
+    if payment_status == "paid":
         print(" Order Confirmed")
     elif payment_status == "pending":
         print("Payment Pending")
@@ -549,22 +558,7 @@ if product_stock>0:
 else:
     print("Out of Stock") 
 
-# Q49. Travel Ticket Validation
 
-age = int(input("Enter Age : "))
-ticket_type= (input("Enter ticket type : "))
-if age >= 60:
-    print("Free Travel")
-elif age>=5:
-    print("Regular Passenger")
-    if ticket_type== "AC":
-        print("AC Ticket")
-    elif ticket_type== "Sleeper":
-        print("Sleeper Ticket")
-    else:
-        print(" Invalid Ticket Type")
-else:
-    print("Free Travel")
 
         #   Topic-7 — match-case
 

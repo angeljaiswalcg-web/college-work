@@ -374,14 +374,14 @@ print(result)
 #or
 s = input("Enter a string: ")
 vowels = ["a", "e", "i", "o", "u", "A", "E", "I", "O", "U"]
-
 result = ""
 for ch in s:
     if ch not in vowels:
         result += ch
 print(result)
 # Level 6 — Midpoint, Half & String Logic
-#45
+#
+
 s = input("Enter a string: ")
 mid = int(len(s) / 2)
 print(s[mid])

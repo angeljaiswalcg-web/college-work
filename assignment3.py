@@ -615,7 +615,7 @@ print(f"Name : {Name}", f"Age : {Age}", f"City : {City}", f"Course : {Course}", 
 # Take a price as input and display it with exactly two decimal places.
 # Use an f-string.
 price = float(input("Enter price: "))
-print(f"{price:,2f}")
+print(f"{price:.2f}")
 # Remember: .2f = exactly 2 digits after the decimal point.
 
 
@@ -629,7 +629,7 @@ print("Age after 5 years:", int(age) + 5)
 
 # Q55. Incorrect Quotes
 # Find and correct the error:
-print("It's Python'")
+print("It'\s Python'")
 
 # Q56. Incorrect Slicing Syntax
 # Find and correct the error:
@@ -643,12 +643,13 @@ print(text[1:4])
 # Why does the program fail?
 # THE SEPARATOR FUNCTION IS COMMA NOT SPACE
 # Rewrite it correctly for the given input.
-a, b = input("").split()
-print(a, b)
+a, b = input().split(", ")
+print(a,b)
 
 # Q58. String Addition vs Numeric Addition
-a, b = input("").split()
-print(int(a) + int(b))
+a,b = int(input().split(","))
+
+print(a + b)
 
 # Q59. Escape Sequence Debugging
 # Find and correct the problem:

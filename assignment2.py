@@ -1,10 +1,11 @@
 #question 1
 age = "25"
-print(age, type(age))
+print(age, type(int(age)))
 
 #question 2
 marks = "75.5"
-print(float(marks), type(float(marks)))
+marks=(float(marks))
+print((marks), type(marks))
 
 #question 3
 number = 50
@@ -53,7 +54,9 @@ print(type(f))
 # age = "19"
 # new_age = age + 1
 # print("Age:", new_age)
-age = "19"
+age = "1
+" \
+""
 new_age = int(age) + 1
 print("Age:", new_age)
 
