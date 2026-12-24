@@ -325,7 +325,7 @@ const timer = setInterval(()=>{
 // }, 2000);
 
 // console.log("End");
-output:
+// output:
 // Start
 // End
 // Middle
@@ -445,21 +445,42 @@ greet("Alex", function() {
 // greet("Alex", function() {
 //   console.log("Welcome!");
 // });
-19. Rewrite the following nested callbacks in a cleaner way (you can just explain the approach or write improved structure):
 
-getUser(function(user) {
-  getPosts(user.id, function(posts) {
-    getComments(posts[0].id, function(comments) {
-      console.log(comments);
-    });
-  });
-});
-Bonus Challenge
-20. Create a small program that:
+// 19. Rewrite the following nested callbacks in a cleaner way (you can just explain the approach or write improved structure):
 
-Prints "Starting process..."
-Waits 2 seconds using setTimeout
-Then prints "Process completed!" using a callback
+// getUser(function(user) {
+//   getPosts(user.id, function(posts) {
+//     getComments(posts[0].id, function(comments) {
+//       console.log(comments);
+//     });
+//   });
+// });
+
+// function showComments(comments) {
+//     console.log(comments);
+// }
+
+// function loadPosts(posts) {
+//     getComments(posts[0].id, showComments);
+// }
+
+// function loadUser(user) {
+//     getPosts(user.id, loadPosts);
+// }
+
+// getUser(loadUser);
+
+// 20. Create a small program that:
+
+// Prints "Starting process..."
+// Waits 2 seconds using setTimeout
+// Then prints "Process completed!" using a callback
+console.log("Starting process...")
+setTimeout(()=>{
+   console.log("Process completed!") 
+},2000)
+
+
 
 
 
