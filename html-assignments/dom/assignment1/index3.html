@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    #box{
+      padding: 5px;
+      margin: 5px;
+      background-color: lightblue;
+      font-size: medium;
+    }
+  </style>
+</head>
+<body>
+  <button id="btn">Toggle Text</button>
+  <div id="box">
+    Welcome!
+  </div>
+  <script>
+    let  btn=document.getElementById("btn");
+    let box=document.getElementById("box");
+    let isChanged=false;
+    btn.addEventListener("click",()=>{
+      if(!isChanged){
+        box.style.backgroundColor="yellow"
+        box.innerText="Box Changed!"
+        isChanged=true;
+      }else{
+        box.style.backgroundColor="lightblue"
+        box.innerText="Welcome!"
+      }
+    })
+  </script>
+</body>
+</html>

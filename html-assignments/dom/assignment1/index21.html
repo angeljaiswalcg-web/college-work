@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background-color: aqua;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">locked!</div>
+    <button id="btn">click to unlock!</button>
+    <script>
+        let btn=document.getElementById("btn");
+        let box=document.getElementById("box")
+        let isUnlocked=false;
+        btn.addEventListener("click",()=>{
+            if(!isUnlocked){
+                box.style.backgroundColor="lightPink";
+                box.innerText="Unlocked"
+                btn.innerText="click to lock!"
+                isUnlocked=true;
+            }else{
+                box.style.backgroundColor="aqua";
+                box.innerText="Locked"
+                isUnlocked=false;
+                btn.innerText="click to unlock!"
+            }
+        })
+    </script>
+</body>
+</html>

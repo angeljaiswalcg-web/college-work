@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">Error!</div>
+    <button id="btn">click me</button>
+    <script>
+        let box=document.getElementById("box")
+        let btn=document.getElementById("btn")
+        let changed=false;
+        btn.addEventListener("click",()=>{
+            if(!changed){
+                box.innerText="success!"
+                box.style.color="green"
+                changed=true;
+            }else{
+                box.innerText="Error"
+                box.style.color="red"
+                changed=false;
+            }
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online / Offline</title>
+
+    <style>
+      #status {
+        width: 150px;
+        padding: 15px;
+        text-align: center;
+        background-color: gray;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="status">Offline</div>
+
+    <br />
+
+    <button id="btn">Go Online</button>
+
+    <script>
+      let status = document.getElementById("status");
+      let btn = document.getElementById("btn");
+
+      let isOnline = false;
+
+      btn.addEventListener("click", function () {
+        if (!isOnline) {
+          status.innerText = "Online";
+          status.style.backgroundColor = "green";
+          btn.innerText = "Go Offline";
+          isOnline = true;
+        } else {
+          status.innerText = "Offline";
+          status.style.backgroundColor = "gray";
+          btn.innerText = "Go Online";
+          isOnline = false;
+        }
+      });
+    </script>
+  </body>
+</html>

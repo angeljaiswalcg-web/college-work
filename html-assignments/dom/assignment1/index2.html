@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Change Style on Click</title>
+    <style>
+      #heading {
+        font-size: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="heading">ANGELIC!</h1>
+    <button id="btn">Change style!</button>
+
+    <script>
+      const btn = document.getElementById("btn");
+      const heading = document.getElementById("heading");
+
+      btn.addEventListener("click", () => {
+        heading.style.color = "white";
+        heading.style.backgroundColor = "pink";
+        heading.style.fontSize = "70px";
+        btn.innerText = "Style changed!";
+      });
+    </script>
+  </body>
+</html>

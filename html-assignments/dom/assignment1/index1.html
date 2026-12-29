@@ -1,1 +1,24 @@
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button id="btn">click to Change text</button>
+    <p id="para">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste quibusdam
+      maxime facere assumenda iure ab exercitationem cum ipsa molestias rem
+      odit, blanditiis optio ex accusamus in similique sit dolore quis.
+    </p>
+    <script>
+      let btn = document.getElementById("btn");
+      let para = document.getElementById("para");
+      btn.addEventListener("click", () => {
+        ((para.innerText = "hi , i am angel!"),
+          (btn.innerText = "text changed!"));
+      });
+    </script>
+  </body>
+</html>

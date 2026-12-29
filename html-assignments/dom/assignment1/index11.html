@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para">Click the button to change text!</p>
+    <button id="btn">click me!</button>
+    <script>
+        let btn = document.getElementById("btn");
+        let para=document.getElementById("para");
+        isChanged=false
+        btn.addEventListener("click",()=>{
+            if (!isChanged){
+                para.innerText="Button was clicked!hehehe ";
+                btn.innerText="hehehe!"
+                isChanged=true;
+            }else{
+                para.innerText="Click the button to change text!"
+                btn.innerText="click me!"
+                isChanged=false
+            }
+            
+        })
+    </script>
+</body>
+</html>

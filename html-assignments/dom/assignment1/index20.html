@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Change Background</title>
+  </head>
+  <body>
+    <h2>Click the button to change the background color.</h2>
+
+    <button id="btn">Change Background</button>
+
+    <script>
+      let btn = document.getElementById("btn");
+
+      btn.addEventListener("click", function () {
+        document.body.style.backgroundColor = "pink";
+      });
+    </script>
+  </body>
+</html>

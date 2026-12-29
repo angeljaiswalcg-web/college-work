@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        #box{
+            width:200px;
+            height:200px;
+            background-color:lightblue;
+            border:2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+<div id="box"></div>
+
+<script>
+
+let box = document.getElementById("box");
+
+let colors = [
+    "red",
+    "blue",
+    "green",
+    "yellow",
+    "pink",
+    "orange",
+    "purple"
+];
+
+document.addEventListener("keydown", function(e){
+
+    if(e.code === "Space"){
+
+        let randomIndex = Math.floor(Math.random() * colors.length);
+
+        box.style.backgroundColor = colors[randomIndex];
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>

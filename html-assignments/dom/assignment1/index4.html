@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" placeholder="Type  something.." id="input">
+    <p>Charcters: <span id="count">0</span></p>
+    <script>
+        let input=document.getElementById("input")
+        let count=document.getElementById("count")
+        input.addEventListener("input",function(){
+            const length = input.value.length;
+            count.innerHTML=length;
+            if(length>40){
+                count.style.color="red";
+            }else{
+                count.style.color="black"
+            }
+        })
+    </script>
+</body>
+</html>

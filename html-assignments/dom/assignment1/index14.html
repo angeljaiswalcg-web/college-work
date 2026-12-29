@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #para1,#para2{
+            border: 2px solid pink;
+            padding: 4px;
+            margin: 3px;
+        }
+    </style>
+</head>
+<body>
+    <p id="para1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aliquam harum reiciendis vel voluptates ipsam, culpa, cum provident dicta inventore, laboriosam quos voluptate minima iure ratione eveniet quis tempora tenetur esse?</p>
+    <p id="para2">abcdefghijklmnopqrstuvwxyz</p>
+
+    <button id="btn">copy 1st paragrapgh content</button>
+    <script>
+        let btn=document.getElementById("btn")
+        let para1=document.getElementById("para1")
+        let para2=document.getElementById("para2")
+        ischanged=false;
+        btn.addEventListener("click",()=>{
+            if(!ischanged){
+                para1.innerText=para2.innerText
+                ischanged=true
+            }
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Todo List</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding:20px;
+        }
+        input{
+            padding:8px;
+        }
+        button{
+            padding:8px 12px;
+            margin-left:5px;
+        }
+        li{
+            margin-top:10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Mini Todo List</h2>
+<input type="text" id="task" placeholder="Enter task">
+<button id="addBtn">Add</button>
+<ul id="list"></ul>
+<script>
+
+let task = document.getElementById("task");
+let addBtn = document.getElementById("addBtn");
+let list = document.getElementById("list");
+addBtn.addEventListener("click", function(){
+    if(task.value == ""){
+        alert("Please enter a task");
+        return;
+    }
+    let li = document.createElement("li");
+    li.innerText = task.value + " ";
+    let deleteBtn = document.createElement("button");
+    deleteBtn.innerText = "Delete";
+    li.appendChild(deleteBtn);
+    list.appendChild(li);
+    task.value = "";
+    deleteBtn.addEventListener("click", function(){
+    li.remove();
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

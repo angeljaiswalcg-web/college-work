@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+
+    <style>
+        body{
+            text-align: center;
+        }
+
+        #count{
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        button{
+            padding:10px 20px;
+            margin:5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Counter App</h1>
+
+    <p id="count">0</p>
+
+    <button id="increase">Increase</button>
+    <button id="decrease">Decrease</button>
+    <button id="reset">Reset</button>
+
+    <script>
+
+        let count = document.getElementById("count");
+        let increase = document.getElementById("increase");
+        let decrease = document.getElementById("decrease");
+        let reset = document.getElementById("reset");
+        let value = 0;
+
+        increase.addEventListener("click", function(){
+            value++;
+            count.innerText = value;
+            if(value > 0){
+                count.style.color = "green";
+            }
+        });
+        decrease.addEventListener("click", function(){
+            value--;
+            count.innerText = value;
+            if(value < 0){
+                count.style.color = "red";
+            }
+            if(value == 0){
+                count.style.color = "black";
+            }
+        });
+
+        reset.addEventListener("click", function(){
+            value = 0;
+            count.innerText = value;
+            count.style.color = "black";
+
+        });
+
+    </script>
+
+</body>
+</html>

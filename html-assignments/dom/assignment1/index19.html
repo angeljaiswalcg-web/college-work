@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #card{
+            padding: 50px;
+            margin: 50px;
+            border:2px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div id="card"></div>
+    <button id="btn">click me </button>
+    <script>
+    let card=document.getElementById("card")
+    let btn=document.getElementById("btn")
+        btn.addEventListener("click",()=>{
+        card.style.backgroundColor="lightGrey";
+        card.style.boxShadow="2px 2px 2px"
+    })
+    </script>
+</body>
+</html>

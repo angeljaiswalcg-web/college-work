@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Mode</title>
+</head>
+<body>
+
+    <h1>Hello Angel!</h1>
+    <p>Welcome to JavaScript.</p>
+    <button id="btn">Dark Mode</button>
+    <script>
+
+        let btn = document.getElementById("btn");
+        let darkMode = false;
+        btn.addEventListener("click", function(){
+            if(!darkMode){
+                document.body.style.backgroundColor = "black";
+                document.body.style.color = "white";
+                btn.innerText = "Light Mode";
+                darkMode = true;
+            }
+            else{
+                document.body.style.backgroundColor = "white";
+                document.body.style.color = "black";
+                btn.innerText = "Dark Mode";
+                darkMode = false;
+            }
+        });
+
+    </script>
+
+</body>
+</html>
