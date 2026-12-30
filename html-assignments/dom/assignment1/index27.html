@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters Remaining Counter</title>
+</head>
+<body>
+    <textarea name="input" id="input"></textarea>
+    <p>characters remaining:<span id="count">80</span></p>
+    <script>
+        let input=document.getElementById("input")
+        let count=document.getElementById("count")
+        input.addEventListener("input",()=>{
+            length=input.value.length;
+            count.innerText=80-length;
+            if(count.innerText<15){
+                count.style.color="red";
+            }else{
+                count.style.color="black"
+            }
+        })
+    </script>
+</body>
+</html>
